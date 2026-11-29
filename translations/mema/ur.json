@@ -1,0 +1,763 @@
+{
+  "extName": {
+    "message": "MEMA: میرے کان، میری آواز",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "extDesc": {
+    "message": "وہی سنیں جو آپ چاہیں۔ MEMA ویب سائٹس پر موسیقی، گالیوں اور دیگر آوازوں کو آپ تک پہنچنے سے پہلے دھیما یا خاموش کر دیتا ہے۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "cmdUndo": {
+    "message": "موجودہ خاموشی واپس لیں"
+  },
+  "tagline": {
+    "message": "میرے کان۔ میری آواز۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "language": {
+    "message": "زبان"
+  },
+  "langAuto": {
+    "message": "خودکار"
+  },
+  "profile": {
+    "message": "پروفائل"
+  },
+  "profile_adult": {
+    "message": "بالغ"
+  },
+  "profile_teen": {
+    "message": "نوجوان"
+  },
+  "profile_kids": {
+    "message": "بچے"
+  },
+  "profileNamePh": {
+    "message": "نئے پروفائل کا نام"
+  },
+  "profileAdd": {
+    "message": "شامل کریں"
+  },
+  "profileSwitched": {
+    "message": "اب استعمال میں: $1"
+  },
+  "lockedTitle": {
+    "message": "ترتیبات مقفل ہیں"
+  },
+  "lockedHint": {
+    "message": "ترتیبات بدلنے، پروفائل تبدیل کرنے یا فلٹرنگ بند کرنے کے لیے PIN درج کریں۔"
+  },
+  "pinPh": {
+    "message": "PIN"
+  },
+  "unlock": {
+    "message": "کھولیں"
+  },
+  "pinWrong": {
+    "message": "یہ PIN درست نہیں ہے۔"
+  },
+  "lockNow": {
+    "message": "مقفل کریں"
+  },
+  "protectionOn": {
+    "message": "حفاظت فعال ہے"
+  },
+  "preset": {
+    "message": "پہلے سے طے شدہ"
+  },
+  "preset_strict": {
+    "message": "سخت"
+  },
+  "preset_moderate": {
+    "message": "معتدل"
+  },
+  "preset_tolerant": {
+    "message": "نرم"
+  },
+  "preset_kids": {
+    "message": "بچے"
+  },
+  "preset_nomusic": {
+    "message": "موسیقی نہیں",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "preset_misophonia": {
+    "message": "میسوفونیا"
+  },
+  "preset_sport": {
+    "message": "کھیل",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "preset_custom": {
+    "message": "حسبِ منشا"
+  },
+  "presetNote_strict": {
+    "message": "ہر قسم کی آواز اور ہر لفظی فہرست کو سب سے سخت سطح پر خاموش کرتا ہے۔"
+  },
+  "presetNote_moderate": {
+    "message": "موسیقی اور تیز آوازوں کو دھیما کرتا ہے۔ فحش آوازیں، سخت گالیاں اور جنسی الفاظ خاموش کرتا ہے۔"
+  },
+  "presetNote_tolerant": {
+    "message": "صرف فحش آوازوں کو دھیما کرتا ہے۔ باقی سب سنائی دیتا ہے۔"
+  },
+  "presetNote_kids": {
+    "message": "گولیوں کی آواز، فحش آوازیں اور تمام لفظی فہرستیں خاموش کرتا ہے۔ سب ٹائٹلز میں الفاظ چھپاتا ہے۔"
+  },
+  "presetNote_nomusic": {
+    "message": "موسیقی خاموش کرتا ہے اور گفتگو برقرار رکھتا ہے۔"
+  },
+  "presetNote_misophonia": {
+    "message": "گفتگو کے علاوہ ہر آواز کو دھیما کرتا ہے۔ ڈیسک ٹاپ ایپ کے ساتھ سب سے بہتر کام کرتا ہے، جو صرف براؤزر نہیں بلکہ ہر ایپ کو فلٹر کر سکتی ہے۔"
+  },
+  "presetNote_sport": {
+    "message": "جب کوئی کمنٹری نہ کر رہا ہو تو ہجوم کا شور اور موسیقی دھیما کرتا ہے۔"
+  },
+  "presetNote_custom": {
+    "message": "آپ کا اپنا انتخاب۔"
+  },
+  "strength": {
+    "message": "شدت"
+  },
+  "strength_relaxed": {
+    "message": "نرم"
+  },
+  "strength_normal": {
+    "message": "عام"
+  },
+  "strength_strict": {
+    "message": "سخت"
+  },
+  "sounds": {
+    "message": "آوازیں"
+  },
+  "cls_music": {
+    "message": "موسیقی"
+  },
+  "cls_gunshot": {
+    "message": "گولیاں اور دھماکے"
+  },
+  "cls_siren": {
+    "message": "سائرن اور الارم"
+  },
+  "cls_laughter": {
+    "message": "ہنسی"
+  },
+  "cls_explicit": {
+    "message": "فحش آوازیں"
+  },
+  "cls_crowd": {
+    "message": "ہجوم کا شور"
+  },
+  "cls_nonspeech": {
+    "message": "گفتگو کے سوا سب کچھ"
+  },
+  "lvl_off": {
+    "message": "بند"
+  },
+  "lvl_lower": {
+    "message": "دھیما"
+  },
+  "lvl_mute": {
+    "message": "خاموش"
+  },
+  "lowerBy": {
+    "message": "کتنا دھیما کریں"
+  },
+  "lowerPct": {
+    "message": "$1% کم آواز"
+  },
+  "cautious": {
+    "message": "محتاط (صرف وہی چلائیں جو پہچانا ہوا ہو)"
+  },
+  "ding": {
+    "message": "گفتگو دوبارہ شروع ہونے پر گھنٹی"
+  },
+  "softstart": {
+    "message": "نرم آغاز (اچانک تیز آواز نہیں)"
+  },
+  "lookahead": {
+    "message": "پیشگی وقفہ"
+  },
+  "look3": {
+    "message": "3 سیکنڈ (تیز)"
+  },
+  "look5": {
+    "message": "5 سیکنڈ (طے شدہ)"
+  },
+  "look8": {
+    "message": "8 سیکنڈ (سب سے محفوظ)"
+  },
+  "wordsTitle": {
+    "message": "مجھے کبھی یہ نہ سنائیں…"
+  },
+  "wordsHint": {
+    "message": "الفاظ یا جملے، کوما سے الگ کریں۔ ویڈیو کے کیپشن کی مدد سے بولے جانے سے پہلے خاموش کر دیے جاتے ہیں۔ مثال: Arsenal، آخری اسکور، کی جانب سے پیش کردہ"
+  },
+  "skipSponsors": {
+    "message": "اسپانسر اشتہار خودبخود چھوڑ دیں"
+  },
+  "wordsPh": {
+    "message": "اسپائلر، اسپانسر، کسی کا نام"
+  },
+  "wordsCount": {
+    "message": "$1 اصول فعال"
+  },
+  "wordsNone": {
+    "message": "ابھی کوئی لفظی اصول نہیں"
+  },
+  "wordsSaved": {
+    "message": "$1 اصول محفوظ ہو گئے۔ لاگو کرنے کے لیے صفحہ دوبارہ لوڈ کریں۔"
+  },
+  "wordsCleared": {
+    "message": "کوئی لفظی اصول نہیں"
+  },
+  "wordListsTitle": {
+    "message": "الفاظ کی فہرستیں"
+  },
+  "wordListsHint": {
+    "message": "تیار شدہ انگریزی فہرستیں، جو آپ کے اپنے الفاظ کی طرح کیپشن کے ذریعے خاموش کی جاتی ہیں۔"
+  },
+  "wl_swearMild": {
+    "message": "گالیاں (ہلکی)"
+  },
+  "wl_swearStrong": {
+    "message": "گالیاں (سخت)"
+  },
+  "wl_blasphemy": {
+    "message": "توہینِ مذہب"
+  },
+  "wl_sexual": {
+    "message": "جنسی الفاظ"
+  },
+  "wl_drugs": {
+    "message": "منشیات"
+  },
+  "wl_slurs": {
+    "message": "نسلی توہین"
+  },
+  "wlSlursNote": {
+    "message": "جب تک آپ منتخب نہ کریں، بند رہتی ہے۔"
+  },
+  "wlCount": {
+    "message": "$1 الفاظ"
+  },
+  "censorSubs": {
+    "message": "سب ٹائٹلز میں بھی الفاظ چھپائیں"
+  },
+  "censorHint": {
+    "message": "ملنے والے الفاظ کیپشن میں ستاروں کی صورت دکھائے جاتے ہیں۔"
+  },
+  "savedToday": {
+    "message": "آج بچایا گیا وقت: $1"
+  },
+  "savedAll": {
+    "message": "اب تک کل: $1"
+  },
+  "savedNone": {
+    "message": "ابھی تک کچھ فلٹر نہیں ہوا۔"
+  },
+  "savedRow": {
+    "message": "$1: $2 بار، $3"
+  },
+  "cat_words": {
+    "message": "الفاظ"
+  },
+  "cat_sponsor": {
+    "message": "اسپانسر اشتہار"
+  },
+  "cat_personal": {
+    "message": "میری آوازیں"
+  },
+  "cat_skipped": {
+    "message": "دوسروں نے چھوڑا"
+  },
+  "cat_unfamiliar": {
+    "message": "غیر مانوس آوازیں"
+  },
+  "cat_other": {
+    "message": "دیگر"
+  },
+  "durH": {
+    "message": "$1 گھنٹے $2 منٹ"
+  },
+  "durM": {
+    "message": "$1 منٹ $2 سیکنڈ"
+  },
+  "durS": {
+    "message": "$1 سیکنڈ"
+  },
+  "mySounds": {
+    "message": "میری آوازیں"
+  },
+  "mySoundsHint": {
+    "message": "کوئی ایسی آواز سنی جو دوبارہ کبھی نہیں سننا چاہتے؟ اس کے فوراً بعد یہ دبائیں۔"
+  },
+  "teach": {
+    "message": "پچھلے 3 سیکنڈ جیسی آوازیں خاموش کریں"
+  },
+  "teachListening": {
+    "message": "سن رہا ہے..."
+  },
+  "teachNoAudio": {
+    "message": "اس ٹیب پر ابھی کسی آواز کا تجزیہ نہیں ہو رہا۔"
+  },
+  "teachNothing": {
+    "message": "پچھلے 3 سیکنڈ میں کچھ سنائی نہیں دیا۔ آواز چلنے کے دوران کوشش کریں۔"
+  },
+  "teachName": {
+    "message": "اس آواز کا نام رکھیں (مثلاً چبانا، سائرن، وہ دھن):"
+  },
+  "teachDefault": {
+    "message": "میری آواز"
+  },
+  "teachLearned": {
+    "message": "\"$1\" سیکھ لیا گیا۔ اب سے یہ خاموش رہے گی۔"
+  },
+  "noProtos": {
+    "message": "ابھی کوئی سیکھی ہوئی آواز نہیں۔"
+  },
+  "forget": {
+    "message": "بھول جائیں"
+  },
+  "missedTitle": {
+    "message": "جو آپ نے نہیں سنا"
+  },
+  "missedNone": {
+    "message": "ابھی کچھ خاموش نہیں ہوا"
+  },
+  "missedAt": {
+    "message": "$1 پر"
+  },
+  "mapsTitle": {
+    "message": "مشترکہ نقشے (نجی)"
+  },
+  "mapsHint": {
+    "message": "جو کچھ معلوم ہو چکا ہے اسے یکجا کریں، تاکہ کسی ویڈیو کی درجہ بندی صرف ایک بار کرنی پڑے۔ صرف اوقات اور زمروں کے نام شیئر ہوتے ہیں، آواز کبھی نہیں۔"
+  },
+  "mapShare": {
+    "message": "میپ سرور استعمال کریں"
+  },
+  "mapServerNone": {
+    "message": "کوئی سرور مقرر نہیں۔ نقشے اسی کمپیوٹر پر رہتے ہیں۔"
+  },
+  "mapConnected": {
+    "message": "منسلک: $1 میڈیا، $2 سیکنڈ معلوم"
+  },
+  "mapUnreachable": {
+    "message": "اس سرور تک رسائی نہیں ہو سکی"
+  },
+  "learnSkips": {
+    "message": "لوگ جو چھوڑتے اور خاموش کرتے ہیں اس سے سیکھیں"
+  },
+  "learnSkipsHint": {
+    "message": "چھوڑنا یا خاموش کرنا ایک ایسا لیبل ہے جو کسی کو لکھنا نہیں پڑا۔ دوسرے سننے والوں کے چھوڑے ہوئے حصے آپ کے لیے خاموش ہوتے ہیں، اور آپ کے بھی اسی طرح شیئر ہوتے ہیں۔"
+  },
+  "export": {
+    "message": "آڈیو نقشہ برآمد کریں"
+  },
+  "clear": {
+    "message": "صاف کریں"
+  },
+  "eventsCount": {
+    "message": "اس آلے پر $1 واقعات درج ہیں"
+  },
+  "mapsCount": {
+    "message": "$1 آڈیو نقشے محفوظ ($2 منٹ پہلے ہی درجہ بند)"
+  },
+  "mapsNone": {
+    "message": "ابھی کوئی آڈیو نقشہ نہیں"
+  },
+  "familyTitle": {
+    "message": "فیملی لاک"
+  },
+  "pinSetHint": {
+    "message": "ایک PIN مقرر کریں (4 سے 8 ہندسے) تاکہ اس کے بغیر ترتیبات، پروفائل یا فلٹرنگ تبدیل نہ ہو سکے۔"
+  },
+  "pinIsSet": {
+    "message": "PIN مقرر ہے۔ ہر بار یہ ونڈو کھلنے پر ترتیبات مقفل ہو جاتی ہیں۔"
+  },
+  "pinNew": {
+    "message": "نیا PIN"
+  },
+  "pinConfirm": {
+    "message": "PIN دوبارہ"
+  },
+  "pinSet": {
+    "message": "PIN مقرر کریں"
+  },
+  "pinChange": {
+    "message": "PIN تبدیل کریں"
+  },
+  "pinRemove": {
+    "message": "PIN ہٹائیں"
+  },
+  "pinBad": {
+    "message": "4 سے 8 ہندسے استعمال کریں۔"
+  },
+  "pinMismatch": {
+    "message": "دونوں PIN ایک جیسے نہیں ہیں۔"
+  },
+  "pinSaved": {
+    "message": "PIN مقرر ہو گیا۔"
+  },
+  "pinRemoved": {
+    "message": "PIN ہٹا دیا گیا۔"
+  },
+  "forgotPin": {
+    "message": "PIN بھول گئے؟ اسے بحال نہیں کیا جا سکتا۔ ری سیٹ کرنے کے لیے ایڈ آن ہٹا کر دوبارہ شامل کریں۔ اس سے اس کی ترتیبات بھی ری سیٹ ہو جائیں گی۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "badge_preparing": {
+    "message": "آگے سن رہا ہے…",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "badge_muted": {
+    "message": "خاموش: $1"
+  },
+  "badge_lowered": {
+    "message": "دھیما: $1"
+  },
+  "badge_about": {
+    "message": "(تقریباً $1 سیکنڈ)"
+  },
+  "badge_skip": {
+    "message": "آگے بڑھیں"
+  },
+  "badge_undo": {
+    "message": "واپس"
+  },
+  "badge_wrong": {
+    "message": "غلط"
+  },
+  "badge_wrong_tip": {
+    "message": "یہ وہ نہیں تھا۔ اسے سننے دیں اور نقشہ درست کریں۔"
+  },
+  "lbl_said": {
+    "message": "کہا گیا \"$1\""
+  },
+  "lbl_sponsor": {
+    "message": "اسپانسر اشتہار"
+  },
+  "lbl_skipped": {
+    "message": "دوسروں نے چھوڑا"
+  },
+  "lbl_unfamiliar": {
+    "message": "غیر مانوس آواز"
+  },
+  "appName": {
+    "message": "MEMA"
+  },
+  "preset_sensory": {
+    "message": "حسی",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetNote_sensory": {
+    "message": "تیز اور اچانک آوازوں کو نرمی سے، ہموار انداز میں دھیما کرتا ہے۔ کوئی آواز کاٹی نہیں جاتی اور بولنے والوں کی آواز صاف رہتی ہے۔ MEMA کی Windows ایپ چبانے اور دیگر ناگوار آوازوں کو بھی دھیما کرتی ہے۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_strict": {
+    "message": "ہر آواز اور الفاظ کی فہرست خاموش",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_moderate": {
+    "message": "اثرات دھیمے، سخت الفاظ خاموش",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_tolerant": {
+    "message": "صرف فحش آوازیں دھیمی",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_kids": {
+    "message": "دھماکے، الفاظ، فحش آوازیں خاموش",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_nomusic": {
+    "message": "موسیقی خاموش، گفتگو برقرار",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_sensory": {
+    "message": "تیز اور اچانک آوازیں نرمی سے دھیمی",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_misophonia": {
+    "message": "گفتگو کے سوا سب دھیما",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_sport": {
+    "message": "ہجوم دھیما، کمنٹری برقرار",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_custom": {
+    "message": "آپ کا اپنا انتخاب",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "allSettings": {
+    "message": "تمام ترتیبات",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusOn": {
+    "message": "اس سائٹ پر فلٹرنگ جاری ہے",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusPaused": {
+    "message": "اس سائٹ پر موقوف",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusPausedShort": {
+    "message": "موقوف",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusOff": {
+    "message": "ہر جگہ بند ہے۔ فلٹرنگ شروع کرنے کے لیے آن کریں۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusApp": {
+    "message": "MEMA ایپ آپ کے پورے PC کو فلٹر کر رہی ہے",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusNA": {
+    "message": "MEMA آواز اور ویڈیو والی ویب سائٹس پر کام کرتا ہے",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "siteThisPage": {
+    "message": "یہ صفحہ",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "siteToggle": {
+    "message": "اس سائٹ کو فلٹر کریں",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "filterHereToo": {
+    "message": "یہاں بھی فلٹر کریں",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "onThisPage": {
+    "message": "اس صفحے پر",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feedEmpty": {
+    "message": "اس صفحے پر ابھی تک کچھ فلٹر نہیں ہوا۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feedEmptyHint": {
+    "message": "MEMA آگے سنتا ہے اور آپ کے سننے سے پہلے کام کر لیتا ہے۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_lowered": {
+    "message": "$1 دھیمی کی گئی",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_muted": {
+    "message": "$1 خاموش کی گئی",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_words": {
+    "message": "بولا گیا لفظ روکا گیا: $1",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_sponsor": {
+    "message": "اسپانسر پیغام خاموش کیا گیا",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_span": {
+    "message": "$1 سے $2 تک",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_from": {
+    "message": "$1 سے",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_now": {
+    "message": "ابھی",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_undone": {
+    "message": "سننے دیا گیا",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_wrong": {
+    "message": "شکریہ، نوٹ کر لیا",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "savedTodayShort": {
+    "message": "آج $1 بچائے",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetsTitle": {
+    "message": "پری سیٹس",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "lockedShort": {
+    "message": "PIN سے مقفل",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "settingsTitle": {
+    "message": "ترتیبات",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secGeneral": {
+    "message": "عمومی",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secWords": {
+    "message": "بولے گئے الفاظ",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secApp": {
+    "message": "Windows کے لیے MEMA",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeTitle": {
+    "message": "جب MEMA ایپ چل رہی ہو",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeApp": {
+    "message": "ایپ کو کرنے دیں",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeAppHint": {
+    "message": "ایپ پہلے ہی آپ کے PC پر چلنے والی ہر چیز فلٹر کرتی ہے، اس لیے ایڈ آن پیچھے ہٹ جاتا ہے۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeBothHint": {
+    "message": "ایڈ آن بھی فلٹر کرتا ہے۔ مفید ہے اگر ایپ براؤزر کو چھوڑنے پر سیٹ ہو۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appRunning": {
+    "message": "MEMA ایپ اس PC پر چل رہی ہے۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appNotRunning": {
+    "message": "MEMA ایپ نہیں چل رہی، اس لیے ایڈ آن خود فلٹر کرتا ہے۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "smooth": {
+    "message": "ہموار تبدیلی (کوئی اچانک جھٹکا نہیں)",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "sitesPaused": {
+    "message": "موقوف سائٹس",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "sitesNone": {
+    "message": "کوئی موقوف سائٹ نہیں۔ ٹول بار بٹن سے کسی سائٹ کو موقوف کریں۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "resume": {
+    "message": "دوبارہ شروع",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secActivity": {
+    "message": "سرگرمی",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secAbout": {
+    "message": "تعارف",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "privacyLine": {
+    "message": "سب کچھ آپ کے آلے پر چلتا ہے۔ آپ جو سنتے ہیں اس میں سے کچھ بھی اپ لوڈ نہیں ہوتا۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "versionLine": {
+    "message": "ورژن $1",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "moreOptions": {
+    "message": "باریک ترتیب",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "teachNoTab": {
+    "message": "پہلے کسی ٹیب میں کچھ چلائیں، پھر یہ دبائیں۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeTitle": {
+    "message": "MEMA میں خوش آمدید",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcome1": {
+    "message": "MEMA آپ کے چلائے گئے مواد سے چند سیکنڈ آگے سنتا ہے۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcome2": {
+    "message": "یہ آپ کی منتخب کردہ آوازیں دھیمی یا خاموش کرتا ہے: موسیقی، گالیاں، اچانک دھماکے اور بہت کچھ۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcome3": {
+    "message": "الفاظ کیپشن سے پکڑے جاتے ہیں، بولے جانے سے پہلے۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePickTitle": {
+    "message": "شروع کرنے کے لیے پری سیٹ چنیں",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePickHint": {
+    "message": "آپ اسے کسی بھی وقت ٹول بار سے بدل سکتے ہیں۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePinTitle": {
+    "message": "MEMA کو ٹول بار پر پن کریں",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePin1": {
+    "message": "براؤزر کے اوپر پزل کے ٹکڑے پر کلک کریں۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePin2": {
+    "message": "MEMA کے ساتھ پن پر کلک کریں۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePin3": {
+    "message": "کسی بھی وقت MEMA بٹن دبا کر دیکھیں کہ اس نے کیا کیا۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeAppTitle": {
+    "message": "ہر جگہ چاہیے؟",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeApp": {
+    "message": "MEMA کی Windows ایپ آپ کے پورے PC کے لیے یہی کرتی ہے: گیمز، کالز، میوزک ایپس اور بہت کچھ۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeDone": {
+    "message": "سب تیار ہے",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeChosen": {
+    "message": "$1 فعال ہے۔ سب تیار ہے۔",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "liveMusic": {
+    "message": "موسیقی فوراً ہٹائیں",
+    "description": "Needs native review"
+  },
+  "liveMusicHint": {
+    "message": "اس ٹیب کی آوازیں رہیں گی۔ باتوں اور ویڈیو کے لیے بہترین۔",
+    "description": "Needs native review"
+  },
+  "liveMusicFail": {
+    "message": "اس ٹیب پر شروع نہیں ہو سکا۔ صفحہ دوبارہ لوڈ کر کے کوشش کریں۔",
+    "description": "Needs native review"
+  },
+  "extNameFree": {
+    "message": "MEMA مفت: صاف کیپشن، موسیقی کے بغیر"
+  },
+  "extDescFree": {
+    "message": "ویڈیوز میں گالیاں (اور چاہیں تو توہین آمیز الفاظ بھی) کیپشن سے خاموش کرتا ہے، اور آوازوں کے نیچے سے موسیقی ہٹاتا ہے۔"
+  },
+  "welcome1Free": {
+    "message": "گالیاں اور آپ کے چنے ہوئے الفاظ ویڈیو کے کیپشن کی مدد سے، بولے جانے سے پہلے خاموش ہو جاتے ہیں۔"
+  },
+  "welcome2Free": {
+    "message": "\"موسیقی فوراً ہٹائیں\" اس ٹیب میں آوازوں کے نیچے سے موسیقی ہٹا دیتا ہے۔"
+  },
+  "welcome3Free": {
+    "message": "کسی بھی وقت بیج سے یا Alt+Shift+U دبا کر واپس لائیں۔"
+  },
+  "feedEmptyHintFree": {
+    "message": "الفاظ کیپشن سے، آپ کے سننے سے پہلے، خاموش کیے جاتے ہیں۔"
+  },
+  "welcomeAppFree": {
+    "message": "جلد آ رہی ہے۔ MEMA کی Windows ایپ آپ کے پورے PC کے لیے یہی کرے گی: گیمز، کالز، میوزک ایپس اور بہت کچھ۔"
+  }
+}

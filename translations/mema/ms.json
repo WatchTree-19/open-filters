@@ -1,0 +1,762 @@
+{
+  "extName": {
+    "message": "MEMA: Telinga Saya, Audio Saya",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "extDesc": {
+    "message": "Dengar apa yang anda pilih. MEMA memperlahankan atau menyenyapkan muzik, makian dan bunyi lain di laman web.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "cmdUndo": {
+    "message": "Batalkan senyap semasa"
+  },
+  "tagline": {
+    "message": "Telinga saya. Audio saya.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "language": {
+    "message": "Bahasa"
+  },
+  "langAuto": {
+    "message": "Automatik"
+  },
+  "profile": {
+    "message": "Profil"
+  },
+  "profile_adult": {
+    "message": "Dewasa"
+  },
+  "profile_teen": {
+    "message": "Remaja"
+  },
+  "profile_kids": {
+    "message": "Kanak-kanak"
+  },
+  "profileNamePh": {
+    "message": "Nama profil baharu"
+  },
+  "profileAdd": {
+    "message": "Tambah"
+  },
+  "profileSwitched": {
+    "message": "Kini digunakan: $1"
+  },
+  "lockedTitle": {
+    "message": "Tetapan dikunci"
+  },
+  "lockedHint": {
+    "message": "Masukkan PIN untuk menukar tetapan, menukar profil atau mematikan penapisan."
+  },
+  "pinPh": {
+    "message": "PIN"
+  },
+  "unlock": {
+    "message": "Buka kunci"
+  },
+  "pinWrong": {
+    "message": "PIN itu tidak betul."
+  },
+  "lockNow": {
+    "message": "Kunci"
+  },
+  "protectionOn": {
+    "message": "Perlindungan aktif"
+  },
+  "preset": {
+    "message": "Pratetap"
+  },
+  "preset_strict": {
+    "message": "Ketat"
+  },
+  "preset_moderate": {
+    "message": "Sederhana"
+  },
+  "preset_tolerant": {
+    "message": "Longgar"
+  },
+  "preset_kids": {
+    "message": "Kanak-kanak"
+  },
+  "preset_nomusic": {
+    "message": "Tanpa muzik",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "preset_misophonia": {
+    "message": "Misofonia"
+  },
+  "preset_sport": {
+    "message": "Sukan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "preset_custom": {
+    "message": "Tersuai"
+  },
+  "presetNote_strict": {
+    "message": "Menyenyapkan semua jenis bunyi dan semua senarai perkataan, pada tahap paling ketat."
+  },
+  "presetNote_moderate": {
+    "message": "Memperlahankan muzik dan kesan bunyi kuat. Menyenyapkan bunyi eksplisit, carutan kasar dan perkataan seksual."
+  },
+  "presetNote_tolerant": {
+    "message": "Hanya memperlahankan bunyi eksplisit. Yang lain dimainkan."
+  },
+  "presetNote_kids": {
+    "message": "Menyenyapkan bunyi tembakan, bunyi eksplisit dan semua senarai perkataan. Menapis sari kata."
+  },
+  "presetNote_nomusic": {
+    "message": "Menyenyapkan muzik dan mengekalkan pertuturan."
+  },
+  "presetNote_misophonia": {
+    "message": "Memperlahankan semua yang bukan pertuturan. Paling berkesan dengan aplikasi desktop, yang boleh menapis setiap aplikasi, bukan pelayar sahaja."
+  },
+  "presetNote_sport": {
+    "message": "Memperlahankan bunyi penonton dan muzik apabila tiada pengulas bercakap."
+  },
+  "presetNote_custom": {
+    "message": "Campuran anda sendiri."
+  },
+  "strength": {
+    "message": "Kekuatan"
+  },
+  "strength_relaxed": {
+    "message": "Santai"
+  },
+  "strength_normal": {
+    "message": "Biasa"
+  },
+  "strength_strict": {
+    "message": "Ketat"
+  },
+  "sounds": {
+    "message": "Bunyi"
+  },
+  "cls_music": {
+    "message": "Muzik"
+  },
+  "cls_gunshot": {
+    "message": "Tembakan dan letupan"
+  },
+  "cls_siren": {
+    "message": "Siren dan penggera"
+  },
+  "cls_laughter": {
+    "message": "Ketawa"
+  },
+  "cls_explicit": {
+    "message": "Bunyi eksplisit"
+  },
+  "cls_crowd": {
+    "message": "Bunyi penonton"
+  },
+  "cls_nonspeech": {
+    "message": "Semua kecuali pertuturan"
+  },
+  "lvl_off": {
+    "message": "Mati"
+  },
+  "lvl_lower": {
+    "message": "Perlahan"
+  },
+  "lvl_mute": {
+    "message": "Senyap"
+  },
+  "lowerBy": {
+    "message": "Berapa banyak diperlahankan"
+  },
+  "lowerPct": {
+    "message": "$1% lebih perlahan"
+  },
+  "cautious": {
+    "message": "Berhati-hati (mainkan hanya yang dikenali)"
+  },
+  "ding": {
+    "message": "Bunyi loceng apabila percakapan bersambung"
+  },
+  "softstart": {
+    "message": "Mula lembut (tiada letupan bunyi)"
+  },
+  "lookahead": {
+    "message": "Masa pandang ke hadapan"
+  },
+  "look3": {
+    "message": "3s (lebih pantas)"
+  },
+  "look5": {
+    "message": "5s (lalai)"
+  },
+  "look8": {
+    "message": "8s (paling selamat)"
+  },
+  "wordsTitle": {
+    "message": "Jangan biarkan saya dengar tentang…"
+  },
+  "wordsHint": {
+    "message": "Perkataan atau frasa, dipisahkan dengan koma. Disenyapkan sebelum disebut, menggunakan sari kata video. Contoh: Arsenal, keputusan akhir, dibawakan oleh"
+  },
+  "skipSponsors": {
+    "message": "Langkau iklan penaja secara automatik"
+  },
+  "wordsPh": {
+    "message": "spoiler, penaja, nama seseorang"
+  },
+  "wordsCount": {
+    "message": "$1 peraturan aktif"
+  },
+  "wordsNone": {
+    "message": "belum ada peraturan perkataan"
+  },
+  "wordsSaved": {
+    "message": "$1 peraturan disimpan. Muat semula halaman untuk menggunakannya."
+  },
+  "wordsCleared": {
+    "message": "tiada peraturan perkataan"
+  },
+  "wordListsTitle": {
+    "message": "Senarai perkataan"
+  },
+  "wordListsHint": {
+    "message": "Senarai bahasa Inggeris sedia ada, disenyapkan melalui sari kata dengan cara yang sama seperti perkataan anda sendiri."
+  },
+  "wl_swearMild": {
+    "message": "Carutan (ringan)"
+  },
+  "wl_swearStrong": {
+    "message": "Carutan (kasar)"
+  },
+  "wl_blasphemy": {
+    "message": "Penghinaan agama"
+  },
+  "wl_sexual": {
+    "message": "Seksual"
+  },
+  "wl_drugs": {
+    "message": "Dadah"
+  },
+  "wl_slurs": {
+    "message": "Cercaan perkauman"
+  },
+  "wlSlursNote": {
+    "message": "Mati melainkan anda memilihnya."
+  },
+  "wlCount": {
+    "message": "$1 perkataan"
+  },
+  "censorSubs": {
+    "message": "Tapis sari kata juga"
+  },
+  "censorHint": {
+    "message": "Perkataan yang sepadan dipaparkan sebagai asterisk dalam sari kata."
+  },
+  "savedToday": {
+    "message": "Masa dijimatkan hari ini: $1"
+  },
+  "savedAll": {
+    "message": "Sepanjang masa: $1"
+  },
+  "savedNone": {
+    "message": "Belum ada yang ditapis."
+  },
+  "savedRow": {
+    "message": "$1: $2 kali, $3"
+  },
+  "cat_words": {
+    "message": "Perkataan"
+  },
+  "cat_sponsor": {
+    "message": "Iklan penaja"
+  },
+  "cat_personal": {
+    "message": "Bunyi saya"
+  },
+  "cat_skipped": {
+    "message": "Dilangkau orang lain"
+  },
+  "cat_unfamiliar": {
+    "message": "Bunyi asing"
+  },
+  "cat_other": {
+    "message": "Lain-lain"
+  },
+  "durH": {
+    "message": "$1j $2m"
+  },
+  "durM": {
+    "message": "$1m $2s"
+  },
+  "durS": {
+    "message": "$1s"
+  },
+  "mySounds": {
+    "message": "Bunyi saya"
+  },
+  "mySoundsHint": {
+    "message": "Terdengar sesuatu yang anda tidak mahu dengar lagi? Tekan ini sejurus selepasnya."
+  },
+  "teach": {
+    "message": "Senyapkan bunyi seperti 3 saat terakhir"
+  },
+  "teachListening": {
+    "message": "sedang mendengar..."
+  },
+  "teachNoAudio": {
+    "message": "Belum ada audio yang dianalisis pada tab ini."
+  },
+  "teachNothing": {
+    "message": "Tiada apa-apa didengar dalam 3s terakhir. Cuba semasa bunyi sedang dimainkan."
+  },
+  "teachName": {
+    "message": "Namakan bunyi ini (contohnya mengunyah, siren, jingle itu):"
+  },
+  "teachDefault": {
+    "message": "bunyi saya"
+  },
+  "teachLearned": {
+    "message": "\"$1\" telah dipelajari. Ia akan disenyapkan mulai sekarang."
+  },
+  "noProtos": {
+    "message": "Belum ada bunyi yang dipelajari."
+  },
+  "forget": {
+    "message": "lupakan"
+  },
+  "missedTitle": {
+    "message": "Apa yang anda terlepas"
+  },
+  "missedNone": {
+    "message": "belum ada yang disenyapkan"
+  },
+  "missedAt": {
+    "message": "pada $1"
+  },
+  "mapsTitle": {
+    "message": "Peta kongsi (peribadi)"
+  },
+  "mapsHint": {
+    "message": "Kumpulkan apa yang telah dikenal pasti, supaya video hanya perlu dikelaskan sekali. Hanya cap masa dan nama kelas dikongsi, bukan audio."
+  },
+  "mapShare": {
+    "message": "Gunakan pelayan peta"
+  },
+  "mapServerNone": {
+    "message": "Tiada pelayan ditetapkan. Peta kekal pada mesin ini."
+  },
+  "mapConnected": {
+    "message": "disambungkan: $1 media, $2s diketahui"
+  },
+  "mapUnreachable": {
+    "message": "tidak dapat mencapai pelayan itu"
+  },
+  "learnSkips": {
+    "message": "Belajar daripada apa yang orang langkau dan senyapkan"
+  },
+  "learnSkipsHint": {
+    "message": "Langkauan atau senyapan ialah label yang tidak perlu ditulis sesiapa. Bahagian yang dilangkau pendengar lain disenyapkan untuk anda; bahagian anda dikongsi dengan cara yang sama."
+  },
+  "export": {
+    "message": "Eksport peta audio"
+  },
+  "clear": {
+    "message": "Kosongkan"
+  },
+  "eventsCount": {
+    "message": "$1 peristiwa direkodkan pada peranti ini"
+  },
+  "mapsCount": {
+    "message": "$1 peta audio disimpan ($2 min sudah dikelaskan)"
+  },
+  "mapsNone": {
+    "message": "belum ada peta audio"
+  },
+  "familyTitle": {
+    "message": "Kunci keluarga"
+  },
+  "pinSetHint": {
+    "message": "Tetapkan PIN (4 hingga 8 digit) supaya tetapan, profil dan penapisan tidak boleh ditukar tanpanya."
+  },
+  "pinIsSet": {
+    "message": "PIN telah ditetapkan. Tetapan dikunci setiap kali tetingkap ini dibuka."
+  },
+  "pinNew": {
+    "message": "PIN baharu"
+  },
+  "pinConfirm": {
+    "message": "Ulang PIN"
+  },
+  "pinSet": {
+    "message": "Tetapkan PIN"
+  },
+  "pinChange": {
+    "message": "Tukar PIN"
+  },
+  "pinRemove": {
+    "message": "Buang PIN"
+  },
+  "pinBad": {
+    "message": "Gunakan 4 hingga 8 digit."
+  },
+  "pinMismatch": {
+    "message": "Kedua-dua PIN tidak sepadan."
+  },
+  "pinSaved": {
+    "message": "PIN ditetapkan."
+  },
+  "pinRemoved": {
+    "message": "PIN dibuang."
+  },
+  "forgotPin": {
+    "message": "Terlupa PIN? Ia tidak boleh dipulihkan. Untuk menetapkannya semula, buang sambungan ini dan tambah semula. Ini juga menetapkan semula tetapannya."
+  },
+  "badge_preparing": {
+    "message": "Mendengar lebih awal…",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "badge_muted": {
+    "message": "Disenyapkan: $1"
+  },
+  "badge_lowered": {
+    "message": "Diperlahankan: $1"
+  },
+  "badge_about": {
+    "message": "(kira-kira $1s)"
+  },
+  "badge_skip": {
+    "message": "Langkau"
+  },
+  "badge_undo": {
+    "message": "Batal"
+  },
+  "badge_wrong": {
+    "message": "Salah"
+  },
+  "badge_wrong_tip": {
+    "message": "Ini bukan apa yang disebut. Benarkan dan betulkan peta."
+  },
+  "lbl_said": {
+    "message": "disebut \"$1\""
+  },
+  "lbl_sponsor": {
+    "message": "Iklan penaja"
+  },
+  "lbl_skipped": {
+    "message": "dilangkau orang lain"
+  },
+  "lbl_unfamiliar": {
+    "message": "bunyi asing"
+  },
+  "appName": {
+    "message": "MEMA"
+  },
+  "preset_sensory": {
+    "message": "Sensori",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetNote_sensory": {
+    "message": "Memperlahankan bunyi kasar dan mengejut dengan lembut, dengan peralihan yang lancar. Tiada bunyi dipotong dan suara kekal jelas. Aplikasi MEMA untuk Windows juga memperlahankan bunyi mengunyah dan bunyi pencetus lain.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_strict": {
+    "message": "Senyapkan semua bunyi dan senarai kata",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_moderate": {
+    "message": "Perlahankan kesan, senyapkan kata kesat",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_tolerant": {
+    "message": "Hanya perlahankan bunyi lucah",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_kids": {
+    "message": "Senyapkan letupan, kata, bunyi lucah",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_nomusic": {
+    "message": "Senyapkan muzik, kekalkan pertuturan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_sensory": {
+    "message": "Perlahankan bunyi kasar dan mengejut",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_misophonia": {
+    "message": "Perlahankan semua kecuali pertuturan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_sport": {
+    "message": "Perlahankan penonton, kekalkan ulasan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_custom": {
+    "message": "Campuran anda sendiri",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "allSettings": {
+    "message": "Semua tetapan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusOn": {
+    "message": "Menapis di laman ini",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusPaused": {
+    "message": "Dijeda di laman ini",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusPausedShort": {
+    "message": "dijeda",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusOff": {
+    "message": "Dimatikan di semua tempat. Hidupkan untuk mula menapis.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusApp": {
+    "message": "Aplikasi MEMA sedang menapis seluruh PC anda",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusNA": {
+    "message": "MEMA berfungsi di laman web yang ada bunyi dan video",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "siteThisPage": {
+    "message": "Halaman ini",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "siteToggle": {
+    "message": "Tapis laman ini",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "filterHereToo": {
+    "message": "Tapis di sini juga",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "onThisPage": {
+    "message": "Di halaman ini",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feedEmpty": {
+    "message": "Belum ada yang ditapis di halaman ini.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feedEmptyHint": {
+    "message": "MEMA mendengar lebih awal dan bertindak sebelum anda mendengarnya.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_lowered": {
+    "message": "$1 diperlahankan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_muted": {
+    "message": "$1 disenyapkan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_words": {
+    "message": "Perkataan disekat: $1",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_sponsor": {
+    "message": "Bacaan penaja disenyapkan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_span": {
+    "message": "$1 hingga $2",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_from": {
+    "message": "dari $1",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_now": {
+    "message": "Sekarang",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_undone": {
+    "message": "Dibenarkan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_wrong": {
+    "message": "Terima kasih, dicatat",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "savedTodayShort": {
+    "message": "$1 dijimatkan hari ini",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetsTitle": {
+    "message": "Pratetap",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "lockedShort": {
+    "message": "Dikunci dengan PIN",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "settingsTitle": {
+    "message": "Tetapan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secGeneral": {
+    "message": "Umum",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secWords": {
+    "message": "Perkataan yang disebut",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secApp": {
+    "message": "MEMA untuk Windows",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeTitle": {
+    "message": "Apabila aplikasi MEMA dihidupkan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeApp": {
+    "message": "Biar aplikasi yang lakukan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeAppHint": {
+    "message": "Aplikasi sudah menapis semua yang dimainkan PC anda, jadi add-on ini berundur.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeBothHint": {
+    "message": "Add-on juga menapis. Berguna jika aplikasi ditetapkan untuk tidak menyentuh pelayar anda.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appRunning": {
+    "message": "Aplikasi MEMA sedang berjalan di PC ini.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appNotRunning": {
+    "message": "Aplikasi MEMA tidak berjalan, jadi add-on menapis sendiri.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "smooth": {
+    "message": "Peralihan lancar (tiada lonjakan mengejut)",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "sitesPaused": {
+    "message": "Laman yang dijeda",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "sitesNone": {
+    "message": "Tiada laman dijeda. Jeda laman melalui butang bar alat.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "resume": {
+    "message": "Sambung",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secActivity": {
+    "message": "Aktiviti",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secAbout": {
+    "message": "Perihal",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "privacyLine": {
+    "message": "Semuanya berjalan pada peranti anda. Tiada apa yang anda dengar dimuat naik.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "versionLine": {
+    "message": "Versi $1",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "moreOptions": {
+    "message": "Penalaan halus",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "teachNoTab": {
+    "message": "Mainkan sesuatu dalam tab dahulu, kemudian tekan ini.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeTitle": {
+    "message": "Selamat datang ke MEMA",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcome1": {
+    "message": "MEMA mendengar beberapa saat lebih awal daripada apa yang anda mainkan.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcome2": {
+    "message": "Ia memperlahankan atau menyenyapkan bunyi pilihan anda: muzik, makian, letupan mengejut dan banyak lagi.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcome3": {
+    "message": "Perkataan dikesan daripada sari kata, sebelum ia disebut.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePickTitle": {
+    "message": "Pilih pratetap permulaan",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePickHint": {
+    "message": "Anda boleh menukarnya bila-bila masa dari bar alat.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePinTitle": {
+    "message": "Sematkan MEMA pada bar alat",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePin1": {
+    "message": "Klik ikon kepingan teka-teki di bahagian atas pelayar anda.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePin2": {
+    "message": "Klik pin di sebelah MEMA.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePin3": {
+    "message": "Klik butang MEMA bila-bila masa untuk melihat apa yang dilakukannya.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeAppTitle": {
+    "message": "Mahu di mana-mana?",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeApp": {
+    "message": "Aplikasi MEMA untuk Windows melakukan perkara sama untuk seluruh PC anda: permainan, panggilan, aplikasi muzik dan banyak lagi.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeDone": {
+    "message": "Semua sedia",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeChosen": {
+    "message": "$1 dihidupkan. Semua sedia.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "liveMusic": {
+    "message": "Buang muzik secara langsung",
+    "description": "Needs native review"
+  },
+  "liveMusicHint": {
+    "message": "Suara dalam tab ini kekal. Terbaik untuk percakapan dan video.",
+    "description": "Needs native review"
+  },
+  "liveMusicFail": {
+    "message": "Tidak dapat dimulakan pada tab ini. Muat semula halaman dan cuba lagi.",
+    "description": "Needs native review"
+  },
+  "extNameFree": {
+    "message": "MEMA Percuma: kapsyen bersih, tanpa muzik"
+  },
+  "extDescFree": {
+    "message": "Menyenyapkan makian (dan kata kufur, jika dihidupkan) dalam video melalui kapsyen, dan membuang muzik dari bawah suara."
+  },
+  "welcome1Free": {
+    "message": "Makian dan perkataan pilihan anda disenyapkan menggunakan sari kata video, sebelum ia disebut."
+  },
+  "welcome2Free": {
+    "message": "Buang muzik secara langsung membuang muzik dari bawah suara dalam tab ini."
+  },
+  "welcome3Free": {
+    "message": "Buat asal bila-bila masa melalui lencana atau Alt+Shift+U."
+  },
+  "feedEmptyHintFree": {
+    "message": "Perkataan disenyapkan daripada sari kata, sebelum anda mendengarnya."
+  },
+  "welcomeAppFree": {
+    "message": "Akan datang. Aplikasi MEMA untuk Windows akan melakukan perkara sama untuk seluruh PC anda: permainan, panggilan, aplikasi muzik dan banyak lagi."
+  }
+}

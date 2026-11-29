@@ -1,0 +1,17 @@
+{
+  "name": "open-filters",
+  "version": "0.1.0",
+  "description": "Open parts of MEMA and Eyes: a flashing-lights checker for video, a caption word filter, word lists and translations.",
+  "license": "MIT",
+  "author": "Sandeep Singh Rai",
+  "main": "index.js",
+  "bin": {
+    "flash-check": "flash/check.js",
+    "caption-check": "captions/check.js"
+  },
+  "files": ["index.js", "flash", "captions", "lists", "LICENSE", "README.md"],
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,683 @@
+{
+  "extName": {
+    "message": "MEMA: My Ears, My Audio"
+  },
+  "extDesc": {
+    "message": "Hear what you choose. MEMA lowers or mutes music, swearing and other sounds on websites before they reach you."
+  },
+  "cmdUndo": {
+    "message": "Undo the current mute"
+  },
+  "tagline": {
+    "message": "My ears. My audio."
+  },
+  "language": {
+    "message": "Language"
+  },
+  "langAuto": {
+    "message": "Auto"
+  },
+  "profile": {
+    "message": "Profile"
+  },
+  "profile_adult": {
+    "message": "Adult"
+  },
+  "profile_teen": {
+    "message": "Teen"
+  },
+  "profile_kids": {
+    "message": "Kids"
+  },
+  "profileNamePh": {
+    "message": "New profile name"
+  },
+  "profileAdd": {
+    "message": "Add"
+  },
+  "profileSwitched": {
+    "message": "Now using: $1"
+  },
+  "lockedTitle": {
+    "message": "Settings are locked"
+  },
+  "lockedHint": {
+    "message": "Enter the PIN to change settings, switch profiles or turn filtering off."
+  },
+  "pinPh": {
+    "message": "PIN"
+  },
+  "unlock": {
+    "message": "Unlock"
+  },
+  "pinWrong": {
+    "message": "That PIN is not right."
+  },
+  "lockNow": {
+    "message": "Lock"
+  },
+  "protectionOn": {
+    "message": "Protection on"
+  },
+  "preset": {
+    "message": "Preset"
+  },
+  "preset_strict": {
+    "message": "Strict"
+  },
+  "preset_moderate": {
+    "message": "Moderate"
+  },
+  "preset_tolerant": {
+    "message": "Tolerant"
+  },
+  "preset_kids": {
+    "message": "Kids"
+  },
+  "preset_nomusic": {
+    "message": "No music"
+  },
+  "preset_misophonia": {
+    "message": "Misophonia"
+  },
+  "preset_sport": {
+    "message": "Sport"
+  },
+  "preset_custom": {
+    "message": "Custom"
+  },
+  "presetNote_strict": {
+    "message": "Mutes every sound type and every word list, at the strictest strength."
+  },
+  "presetNote_moderate": {
+    "message": "Lowers music and loud effects. Mutes explicit sounds, strong swearing and sexual words."
+  },
+  "presetNote_tolerant": {
+    "message": "Only lowers explicit sounds. Everything else plays."
+  },
+  "presetNote_kids": {
+    "message": "Mutes gunshots, explicit sounds and every word list. Censors subtitles."
+  },
+  "presetNote_nomusic": {
+    "message": "Mutes music and keeps speech."
+  },
+  "presetNote_misophonia": {
+    "message": "Lowers everything that is not speech. Works best with the desktop app, which can filter every app, not just the browser."
+  },
+  "presetNote_sport": {
+    "message": "Lowers crowd noise and music when no one is commentating."
+  },
+  "presetNote_custom": {
+    "message": "Your own mix."
+  },
+  "strength": {
+    "message": "Strength"
+  },
+  "strength_relaxed": {
+    "message": "Relaxed"
+  },
+  "strength_normal": {
+    "message": "Normal"
+  },
+  "strength_strict": {
+    "message": "Strict"
+  },
+  "sounds": {
+    "message": "Sounds"
+  },
+  "cls_music": {
+    "message": "Music"
+  },
+  "cls_gunshot": {
+    "message": "Gunshots and explosions"
+  },
+  "cls_siren": {
+    "message": "Sirens and alarms"
+  },
+  "cls_laughter": {
+    "message": "Laughter"
+  },
+  "cls_explicit": {
+    "message": "Explicit sounds"
+  },
+  "cls_crowd": {
+    "message": "Crowd noise"
+  },
+  "cls_nonspeech": {
+    "message": "Everything except speech"
+  },
+  "lvl_off": {
+    "message": "Off"
+  },
+  "lvl_lower": {
+    "message": "Lower"
+  },
+  "lvl_mute": {
+    "message": "Mute"
+  },
+  "lowerBy": {
+    "message": "How much to lower"
+  },
+  "lowerPct": {
+    "message": "$1% quieter"
+  },
+  "cautious": {
+    "message": "Cautious (only play what I recognise)"
+  },
+  "ding": {
+    "message": "Ding when talk resumes"
+  },
+  "softstart": {
+    "message": "Soft start (no volume blasts)"
+  },
+  "lookahead": {
+    "message": "Lookahead delay"
+  },
+  "look3": {
+    "message": "3s (snappier)"
+  },
+  "look5": {
+    "message": "5s (default)"
+  },
+  "look8": {
+    "message": "8s (safest)"
+  },
+  "wordsTitle": {
+    "message": "Never let me hear about…"
+  },
+  "wordsHint": {
+    "message": "Words or phrases, comma separated. Silenced before they are spoken, using the video's captions. For example: Arsenal, final score, brought to you by"
+  },
+  "skipSponsors": {
+    "message": "Skip sponsor reads automatically"
+  },
+  "wordsPh": {
+    "message": "spoilers, sponsor, someone's name"
+  },
+  "wordsCount": {
+    "message": "$1 rule(s) active"
+  },
+  "wordsNone": {
+    "message": "No word rules yet."
+  },
+  "wordsSaved": {
+    "message": "$1 rule(s) saved. Reload the page to apply."
+  },
+  "wordsCleared": {
+    "message": "No word rules."
+  },
+  "wordListsTitle": {
+    "message": "Word lists"
+  },
+  "wordListsHint": {
+    "message": "Ready-made English lists, muted using captions in the same way as your own words."
+  },
+  "wl_swearMild": {
+    "message": "Swearing (mild)"
+  },
+  "wl_swearStrong": {
+    "message": "Swearing (strong)"
+  },
+  "wl_blasphemy": {
+    "message": "Blasphemy"
+  },
+  "wl_sexual": {
+    "message": "Sexual"
+  },
+  "wl_drugs": {
+    "message": "Drugs"
+  },
+  "wl_slurs": {
+    "message": "Slurs"
+  },
+  "wlSlursNote": {
+    "message": "Off unless you choose it."
+  },
+  "wlCount": {
+    "message": "$1 words"
+  },
+  "censorSubs": {
+    "message": "Censor subtitles too"
+  },
+  "censorHint": {
+    "message": "Matched words are shown as asterisks in captions."
+  },
+  "savedToday": {
+    "message": "Time saved today: $1"
+  },
+  "savedAll": {
+    "message": "All time: $1"
+  },
+  "savedNone": {
+    "message": "Nothing filtered yet."
+  },
+  "savedRow": {
+    "message": "$1: $2 times, $3"
+  },
+  "cat_words": {
+    "message": "Words"
+  },
+  "cat_sponsor": {
+    "message": "Sponsor reads"
+  },
+  "cat_personal": {
+    "message": "My sounds"
+  },
+  "cat_skipped": {
+    "message": "Skipped by others"
+  },
+  "cat_unfamiliar": {
+    "message": "Unfamiliar sounds"
+  },
+  "cat_other": {
+    "message": "Other"
+  },
+  "durH": {
+    "message": "$1h $2m"
+  },
+  "durM": {
+    "message": "$1m $2s"
+  },
+  "durS": {
+    "message": "$1s"
+  },
+  "mySounds": {
+    "message": "My sounds"
+  },
+  "mySoundsHint": {
+    "message": "Heard something you never want to hear again? Press this right after it."
+  },
+  "teach": {
+    "message": "Mute sounds like the last 3 seconds"
+  },
+  "teachListening": {
+    "message": "listening..."
+  },
+  "teachNoAudio": {
+    "message": "No audio being analysed on this tab yet."
+  },
+  "teachNothing": {
+    "message": "Nothing heard in the last 3s. Try while the sound is playing."
+  },
+  "teachName": {
+    "message": "Name this sound (for example chewing, sirens, that jingle):"
+  },
+  "teachDefault": {
+    "message": "my sound"
+  },
+  "teachLearned": {
+    "message": "Learned \"$1\". It will be muted from now on."
+  },
+  "noProtos": {
+    "message": "No learned sounds yet."
+  },
+  "forget": {
+    "message": "forget"
+  },
+  "missedTitle": {
+    "message": "What you missed"
+  },
+  "missedNone": {
+    "message": "Nothing silenced yet."
+  },
+  "missedAt": {
+    "message": "at $1"
+  },
+  "mapsTitle": {
+    "message": "Shared maps (private)"
+  },
+  "mapsHint": {
+    "message": "Pool what has been worked out, so a video only ever needs classifying once. Only timestamps and class names are shared, never audio."
+  },
+  "mapShare": {
+    "message": "Use a map server"
+  },
+  "mapServerNone": {
+    "message": "No server set. Maps stay on this machine."
+  },
+  "mapConnected": {
+    "message": "connected: $1 media, $2s known"
+  },
+  "mapUnreachable": {
+    "message": "cannot reach that server"
+  },
+  "learnSkips": {
+    "message": "Learn from what people skip and mute"
+  },
+  "learnSkipsHint": {
+    "message": "A skip or a mute is a label nobody had to write. Stretches other listeners skipped are muted for you; yours are shared the same way."
+  },
+  "export": {
+    "message": "Export audio map"
+  },
+  "clear": {
+    "message": "Clear"
+  },
+  "eventsCount": {
+    "message": "$1 events recorded on this device"
+  },
+  "mapsCount": {
+    "message": "$1 audio maps stored ($2 min already classified)"
+  },
+  "mapsNone": {
+    "message": "no audio maps yet"
+  },
+  "familyTitle": {
+    "message": "Family lock"
+  },
+  "pinSetHint": {
+    "message": "Set a PIN (4 to 8 digits) so settings, profiles and filtering cannot be changed without it."
+  },
+  "pinIsSet": {
+    "message": "A PIN is set. Settings lock each time this window opens."
+  },
+  "pinNew": {
+    "message": "New PIN"
+  },
+  "pinConfirm": {
+    "message": "Repeat PIN"
+  },
+  "pinSet": {
+    "message": "Set PIN"
+  },
+  "pinChange": {
+    "message": "Change PIN"
+  },
+  "pinRemove": {
+    "message": "Remove PIN"
+  },
+  "pinBad": {
+    "message": "Use 4 to 8 digits."
+  },
+  "pinMismatch": {
+    "message": "The two PINs do not match."
+  },
+  "pinSaved": {
+    "message": "PIN set."
+  },
+  "pinRemoved": {
+    "message": "PIN removed."
+  },
+  "forgotPin": {
+    "message": "Forgot the PIN? It cannot be recovered. To reset it, remove the add-on and add it again. This also resets its settings."
+  },
+  "badge_preparing": {
+    "message": "Listening ahead…"
+  },
+  "badge_muted": {
+    "message": "Muted: $1"
+  },
+  "badge_lowered": {
+    "message": "Lowered: $1"
+  },
+  "badge_about": {
+    "message": "(about $1s)"
+  },
+  "badge_skip": {
+    "message": "Skip"
+  },
+  "badge_undo": {
+    "message": "Undo"
+  },
+  "badge_wrong": {
+    "message": "Wrong"
+  },
+  "badge_wrong_tip": {
+    "message": "This was not what it said. Let it through and correct the map."
+  },
+  "lbl_said": {
+    "message": "said \"$1\""
+  },
+  "lbl_sponsor": {
+    "message": "Sponsor read"
+  },
+  "lbl_skipped": {
+    "message": "skipped by others"
+  },
+  "lbl_unfamiliar": {
+    "message": "unfamiliar sound"
+  },
+  "appName": {
+    "message": "MEMA"
+  },
+  "preset_sensory": {
+    "message": "Sensory"
+  },
+  "presetNote_sensory": {
+    "message": "Turns harsh and sudden sounds down gently, with smooth fades. Nothing is cut out and voices stay clear. The MEMA Windows app also lowers chewing and other trigger sounds."
+  },
+  "presetShort_strict": {
+    "message": "Mutes every sound and word list"
+  },
+  "presetShort_moderate": {
+    "message": "Lowers effects, mutes strong words"
+  },
+  "presetShort_tolerant": {
+    "message": "Only lowers explicit sounds"
+  },
+  "presetShort_kids": {
+    "message": "Mutes bangs, words, explicit"
+  },
+  "presetShort_nomusic": {
+    "message": "Mutes music, keeps speech"
+  },
+  "presetShort_sensory": {
+    "message": "Gently lowers harsh, sudden sounds"
+  },
+  "presetShort_misophonia": {
+    "message": "Lowers everything but speech"
+  },
+  "presetShort_sport": {
+    "message": "Lowers the crowd, keeps commentary"
+  },
+  "presetShort_custom": {
+    "message": "Your own mix"
+  },
+  "allSettings": {
+    "message": "All settings"
+  },
+  "statusOn": {
+    "message": "Filtering on this site"
+  },
+  "statusPaused": {
+    "message": "Paused on this site"
+  },
+  "statusPausedShort": {
+    "message": "paused"
+  },
+  "statusOff": {
+    "message": "Off everywhere. Turn on to start filtering."
+  },
+  "statusApp": {
+    "message": "The MEMA app is filtering your whole PC"
+  },
+  "statusNA": {
+    "message": "MEMA works on websites with sound and video"
+  },
+  "siteThisPage": {
+    "message": "This page"
+  },
+  "siteToggle": {
+    "message": "Filter this site"
+  },
+  "filterHereToo": {
+    "message": "Filter here too"
+  },
+  "onThisPage": {
+    "message": "On this page"
+  },
+  "feedEmpty": {
+    "message": "Nothing filtered on this page yet."
+  },
+  "feedEmptyHint": {
+    "message": "MEMA listens ahead and acts before you hear it."
+  },
+  "feed_lowered": {
+    "message": "$1 lowered"
+  },
+  "feed_muted": {
+    "message": "$1 muted"
+  },
+  "feed_words": {
+    "message": "Spoken word blocked: $1"
+  },
+  "feed_sponsor": {
+    "message": "Sponsor read silenced"
+  },
+  "feed_span": {
+    "message": "$1 to $2"
+  },
+  "feed_from": {
+    "message": "from $1"
+  },
+  "feed_now": {
+    "message": "Now"
+  },
+  "feed_undone": {
+    "message": "Let through"
+  },
+  "feed_wrong": {
+    "message": "Thanks, noted"
+  },
+  "savedTodayShort": {
+    "message": "$1 saved today"
+  },
+  "presetsTitle": {
+    "message": "Presets"
+  },
+  "lockedShort": {
+    "message": "Locked with a PIN"
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "secGeneral": {
+    "message": "General"
+  },
+  "secWords": {
+    "message": "Spoken words"
+  },
+  "secApp": {
+    "message": "MEMA for Windows"
+  },
+  "appModeTitle": {
+    "message": "When the MEMA app is on"
+  },
+  "appModeApp": {
+    "message": "Let the app do it"
+  },
+  "appModeAppHint": {
+    "message": "The app already filters everything your PC plays, so the add-on steps back."
+  },
+  "appModeBothHint": {
+    "message": "The add-on filters as well. Useful if the app is set to leave your browser alone."
+  },
+  "appRunning": {
+    "message": "The MEMA app is running on this PC."
+  },
+  "appNotRunning": {
+    "message": "The MEMA app is not running, so the add-on filters on its own."
+  },
+  "smooth": {
+    "message": "Smooth fades (no sudden jumps)"
+  },
+  "sitesPaused": {
+    "message": "Paused sites"
+  },
+  "sitesNone": {
+    "message": "No paused sites. Pause a site from the toolbar button."
+  },
+  "resume": {
+    "message": "Resume"
+  },
+  "secActivity": {
+    "message": "Activity"
+  },
+  "secAbout": {
+    "message": "About"
+  },
+  "privacyLine": {
+    "message": "Everything runs on your device. Nothing you hear is uploaded."
+  },
+  "versionLine": {
+    "message": "Version $1"
+  },
+  "moreOptions": {
+    "message": "Fine tuning"
+  },
+  "teachNoTab": {
+    "message": "Play something in a tab first, then press this."
+  },
+  "welcomeTitle": {
+    "message": "Welcome to MEMA"
+  },
+  "welcome1": {
+    "message": "MEMA listens a few seconds ahead of what you play."
+  },
+  "welcome2": {
+    "message": "It lowers or mutes the sounds you choose: music, swearing, sudden bangs and more."
+  },
+  "welcome3": {
+    "message": "Words are caught from the captions, before they are spoken."
+  },
+  "welcomePickTitle": {
+    "message": "Pick a starting preset"
+  },
+  "welcomePickHint": {
+    "message": "You can change it any time from the toolbar."
+  },
+  "welcomePinTitle": {
+    "message": "Pin MEMA to your toolbar"
+  },
+  "welcomePin1": {
+    "message": "Click the puzzle piece at the top of your browser."
+  },
+  "welcomePin2": {
+    "message": "Click the pin next to MEMA."
+  },
+  "welcomePin3": {
+    "message": "Click the MEMA button any time to see what it did."
+  },
+  "welcomeAppTitle": {
+    "message": "Want it everywhere?"
+  },
+  "welcomeApp": {
+    "message": "The MEMA Windows app does the same for your whole PC: games, calls, music apps and more."
+  },
+  "welcomeDone": {
+    "message": "All set"
+  },
+  "welcomeChosen": {
+    "message": "$1 is on. You are all set."
+  },
+  "liveMusic": {
+    "message": "Remove music live"
+  },
+  "liveMusicHint": {
+    "message": "Keeps the voices on this tab. Best for talk and video."
+  },
+  "liveMusicFail": {
+    "message": "Could not start on this tab. Reload the page and try again."
+  },
+  "extNameFree": {
+    "message": "MEMA Free: clean captions, no music"
+  },
+  "extDescFree": {
+    "message": "Mutes swear words (and blasphemy, if you switch it on) on videos using their captions, and takes music out from under voices."
+  },
+  "welcome1Free": {
+    "message": "Swear words and words you choose are muted using the video's captions, before they are spoken."
+  },
+  "welcome2Free": {
+    "message": "Remove music live takes the music out from under voices in this tab."
+  },
+  "welcome3Free": {
+    "message": "Undo any time from the badge or Alt+Shift+U."
+  },
+  "feedEmptyHintFree": {
+    "message": "Words are muted from the captions, before you hear them."
+  },
+  "welcomeAppFree": {
+    "message": "Coming soon. The MEMA Windows app will do the same for your whole PC: games, calls, music apps and more."
+  }
+}

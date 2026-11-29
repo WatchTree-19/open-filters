@@ -1,0 +1,762 @@
+{
+  "extName": {
+    "message": "MEMA: أذناي، صوتي",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "extDesc": {
+    "message": "اسمع ما تختاره. يخفض MEMA أو يكتم الموسيقى والشتائم وأصواتًا أخرى في المواقع قبل أن تصل إليك.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "cmdUndo": {
+    "message": "التراجع عن الكتم الحالي"
+  },
+  "tagline": {
+    "message": "أذناي. صوتي.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "language": {
+    "message": "اللغة"
+  },
+  "langAuto": {
+    "message": "تلقائي"
+  },
+  "profile": {
+    "message": "الملف الشخصي"
+  },
+  "profile_adult": {
+    "message": "بالغ"
+  },
+  "profile_teen": {
+    "message": "مراهق"
+  },
+  "profile_kids": {
+    "message": "أطفال"
+  },
+  "profileNamePh": {
+    "message": "اسم ملف شخصي جديد"
+  },
+  "profileAdd": {
+    "message": "إضافة"
+  },
+  "profileSwitched": {
+    "message": "الملف المستخدم الآن: $1"
+  },
+  "lockedTitle": {
+    "message": "الإعدادات مقفلة"
+  },
+  "lockedHint": {
+    "message": "أدخل الرمز السري لتغيير الإعدادات أو تبديل الملف الشخصي أو إيقاف التصفية."
+  },
+  "pinPh": {
+    "message": "الرمز السري"
+  },
+  "unlock": {
+    "message": "فتح القفل"
+  },
+  "pinWrong": {
+    "message": "الرمز السري غير صحيح."
+  },
+  "lockNow": {
+    "message": "قفل"
+  },
+  "protectionOn": {
+    "message": "الحماية مفعّلة"
+  },
+  "preset": {
+    "message": "الإعداد المسبق"
+  },
+  "preset_strict": {
+    "message": "صارم"
+  },
+  "preset_moderate": {
+    "message": "معتدل"
+  },
+  "preset_tolerant": {
+    "message": "متساهل"
+  },
+  "preset_kids": {
+    "message": "أطفال"
+  },
+  "preset_nomusic": {
+    "message": "بلا موسيقى",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "preset_misophonia": {
+    "message": "الميزوفونيا"
+  },
+  "preset_sport": {
+    "message": "رياضة",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "preset_custom": {
+    "message": "مخصص"
+  },
+  "presetNote_strict": {
+    "message": "يكتم كل أنواع الأصوات وكل قوائم الكلمات، بأعلى درجة صرامة."
+  },
+  "presetNote_moderate": {
+    "message": "يخفض الموسيقى والمؤثرات العالية. يكتم الأصوات الفاحشة والشتائم القوية والكلمات الجنسية."
+  },
+  "presetNote_tolerant": {
+    "message": "يخفض الأصوات الفاحشة فقط. كل ما عداها يُسمع."
+  },
+  "presetNote_kids": {
+    "message": "يكتم أصوات الرصاص والأصوات الفاحشة وكل قوائم الكلمات، ويخفي الكلمات في الترجمة."
+  },
+  "presetNote_nomusic": {
+    "message": "يكتم الموسيقى ويبقي الكلام."
+  },
+  "presetNote_misophonia": {
+    "message": "يخفض كل ما ليس كلامًا. يعمل بأفضل شكل مع تطبيق سطح المكتب الذي يصفّي كل التطبيقات وليس المتصفح فقط."
+  },
+  "presetNote_sport": {
+    "message": "يخفض ضجيج الجمهور والموسيقى عندما لا يتكلم المعلق."
+  },
+  "presetNote_custom": {
+    "message": "مزيجك الخاص."
+  },
+  "strength": {
+    "message": "الشدة"
+  },
+  "strength_relaxed": {
+    "message": "مرنة"
+  },
+  "strength_normal": {
+    "message": "عادية"
+  },
+  "strength_strict": {
+    "message": "صارمة"
+  },
+  "sounds": {
+    "message": "الأصوات"
+  },
+  "cls_music": {
+    "message": "الموسيقى"
+  },
+  "cls_gunshot": {
+    "message": "إطلاق النار والانفجارات"
+  },
+  "cls_siren": {
+    "message": "صفارات الإنذار والتنبيهات"
+  },
+  "cls_laughter": {
+    "message": "الضحك"
+  },
+  "cls_explicit": {
+    "message": "الأصوات الفاحشة"
+  },
+  "cls_crowd": {
+    "message": "ضجيج الجمهور"
+  },
+  "cls_nonspeech": {
+    "message": "كل شيء عدا الكلام"
+  },
+  "lvl_off": {
+    "message": "إيقاف"
+  },
+  "lvl_lower": {
+    "message": "خفض"
+  },
+  "lvl_mute": {
+    "message": "كتم"
+  },
+  "lowerBy": {
+    "message": "مقدار الخفض"
+  },
+  "lowerPct": {
+    "message": "أهدأ بنسبة $1%"
+  },
+  "cautious": {
+    "message": "حذر (لا تشغّل إلا ما أعرفه)"
+  },
+  "ding": {
+    "message": "تنبيه عند عودة الكلام"
+  },
+  "softstart": {
+    "message": "بداية هادئة (دون ارتفاع مفاجئ في الصوت)"
+  },
+  "lookahead": {
+    "message": "مدة الاستباق"
+  },
+  "look3": {
+    "message": "3 ث (أسرع)"
+  },
+  "look5": {
+    "message": "5 ث (افتراضي)"
+  },
+  "look8": {
+    "message": "8 ث (الأكثر أمانًا)"
+  },
+  "wordsTitle": {
+    "message": "لا تُسمعني أبدًا عن…"
+  },
+  "wordsHint": {
+    "message": "كلمات أو عبارات تفصل بينها فواصل. تُكتم قبل أن تُقال، باستخدام ترجمة الفيديو. مثال: Arsenal، النتيجة النهائية، برعاية"
+  },
+  "skipSponsors": {
+    "message": "تخطي الإعلانات الممولة تلقائيًا"
+  },
+  "wordsPh": {
+    "message": "حرق الأحداث، راعٍ، اسم شخص"
+  },
+  "wordsCount": {
+    "message": "$1 قاعدة مفعّلة"
+  },
+  "wordsNone": {
+    "message": "لا توجد قواعد كلمات بعد"
+  },
+  "wordsSaved": {
+    "message": "تم حفظ $1 قاعدة. أعد تحميل الصفحة لتطبيقها."
+  },
+  "wordsCleared": {
+    "message": "لا توجد قواعد كلمات"
+  },
+  "wordListsTitle": {
+    "message": "قوائم الكلمات"
+  },
+  "wordListsHint": {
+    "message": "قوائم إنجليزية جاهزة، تُكتم باستخدام الترجمة بالطريقة نفسها التي تُكتم بها كلماتك."
+  },
+  "wl_swearMild": {
+    "message": "شتائم (خفيفة)"
+  },
+  "wl_swearStrong": {
+    "message": "شتائم (قوية)"
+  },
+  "wl_blasphemy": {
+    "message": "تجديف"
+  },
+  "wl_sexual": {
+    "message": "ألفاظ جنسية"
+  },
+  "wl_drugs": {
+    "message": "مخدرات"
+  },
+  "wl_slurs": {
+    "message": "إهانات عنصرية"
+  },
+  "wlSlursNote": {
+    "message": "متوقفة ما لم تخترها."
+  },
+  "wlCount": {
+    "message": "$1 كلمة"
+  },
+  "censorSubs": {
+    "message": "إخفاء الكلمات في الترجمة أيضًا"
+  },
+  "censorHint": {
+    "message": "تظهر الكلمات المطابقة كنجوم في الترجمة."
+  },
+  "savedToday": {
+    "message": "الوقت الموفَّر اليوم: $1"
+  },
+  "savedAll": {
+    "message": "منذ البداية: $1"
+  },
+  "savedNone": {
+    "message": "لم تتم تصفية شيء بعد."
+  },
+  "savedRow": {
+    "message": "$1: $2 مرة، $3"
+  },
+  "cat_words": {
+    "message": "كلمات"
+  },
+  "cat_sponsor": {
+    "message": "إعلانات ممولة"
+  },
+  "cat_personal": {
+    "message": "أصواتي"
+  },
+  "cat_skipped": {
+    "message": "تخطاها آخرون"
+  },
+  "cat_unfamiliar": {
+    "message": "أصوات غير مألوفة"
+  },
+  "cat_other": {
+    "message": "أخرى"
+  },
+  "durH": {
+    "message": "$1 س $2 د"
+  },
+  "durM": {
+    "message": "$1 د $2 ث"
+  },
+  "durS": {
+    "message": "$1 ث"
+  },
+  "mySounds": {
+    "message": "أصواتي"
+  },
+  "mySoundsHint": {
+    "message": "سمعت شيئًا لا تريد سماعه مجددًا؟ اضغط هنا بعده مباشرة."
+  },
+  "teach": {
+    "message": "اكتم الأصوات المشابهة لآخر 3 ثوانٍ"
+  },
+  "teachListening": {
+    "message": "جارٍ الاستماع..."
+  },
+  "teachNoAudio": {
+    "message": "لا يوجد صوت قيد التحليل في هذه الصفحة بعد."
+  },
+  "teachNothing": {
+    "message": "لم يُسمع شيء في آخر 3 ثوانٍ. حاول أثناء تشغيل الصوت."
+  },
+  "teachName": {
+    "message": "سمِّ هذا الصوت (مثل المضغ، صفارات الإنذار، تلك النغمة):"
+  },
+  "teachDefault": {
+    "message": "صوتي"
+  },
+  "teachLearned": {
+    "message": "تم تعلّم \"$1\". سيُكتم من الآن فصاعدًا."
+  },
+  "noProtos": {
+    "message": "لا توجد أصوات متعلَّمة بعد."
+  },
+  "forget": {
+    "message": "انسَ"
+  },
+  "missedTitle": {
+    "message": "ما فاتك"
+  },
+  "missedNone": {
+    "message": "لم يُكتم شيء بعد"
+  },
+  "missedAt": {
+    "message": "عند $1"
+  },
+  "mapsTitle": {
+    "message": "الخرائط المشتركة (خاصة)"
+  },
+  "mapsHint": {
+    "message": "شارك ما تم تحليله حتى لا يحتاج أي فيديو إلى التصنيف إلا مرة واحدة. تُشارك الأوقات وأسماء الأصناف فقط، ولا يُشارك الصوت أبدًا."
+  },
+  "mapShare": {
+    "message": "استخدام خادم خرائط"
+  },
+  "mapServerNone": {
+    "message": "لم يُحدد خادم. تبقى الخرائط على هذا الجهاز."
+  },
+  "mapConnected": {
+    "message": "متصل: $1 وسائط، $2 ث معروفة"
+  },
+  "mapUnreachable": {
+    "message": "تعذر الوصول إلى هذا الخادم"
+  },
+  "learnSkips": {
+    "message": "التعلم مما يتخطاه الناس ويكتمونه"
+  },
+  "learnSkipsHint": {
+    "message": "التخطي أو الكتم تصنيف لم يضطر أحد إلى كتابته. ما تخطاه مستمعون آخرون يُكتم لك، وما تتخطاه أنت يُشارك بالطريقة نفسها."
+  },
+  "export": {
+    "message": "تصدير خريطة الصوت"
+  },
+  "clear": {
+    "message": "مسح"
+  },
+  "eventsCount": {
+    "message": "$1 حدث مسجّل على هذا الجهاز"
+  },
+  "mapsCount": {
+    "message": "$1 خريطة صوت محفوظة ($2 دقيقة مصنفة مسبقًا)"
+  },
+  "mapsNone": {
+    "message": "لا توجد خرائط صوت بعد"
+  },
+  "familyTitle": {
+    "message": "قفل العائلة"
+  },
+  "pinSetHint": {
+    "message": "عيّن رمزًا سريًا (من 4 إلى 8 أرقام) حتى لا يمكن تغيير الإعدادات أو الملفات الشخصية أو التصفية بدونه."
+  },
+  "pinIsSet": {
+    "message": "تم تعيين رمز سري. تُقفل الإعدادات في كل مرة تُفتح فيها هذه النافذة."
+  },
+  "pinNew": {
+    "message": "رمز سري جديد"
+  },
+  "pinConfirm": {
+    "message": "أعد إدخال الرمز"
+  },
+  "pinSet": {
+    "message": "تعيين الرمز"
+  },
+  "pinChange": {
+    "message": "تغيير الرمز"
+  },
+  "pinRemove": {
+    "message": "إزالة الرمز"
+  },
+  "pinBad": {
+    "message": "استخدم من 4 إلى 8 أرقام."
+  },
+  "pinMismatch": {
+    "message": "الرمزان غير متطابقين."
+  },
+  "pinSaved": {
+    "message": "تم تعيين الرمز السري."
+  },
+  "pinRemoved": {
+    "message": "تمت إزالة الرمز السري."
+  },
+  "forgotPin": {
+    "message": "نسيت الرمز السري؟ لا يمكن استعادته. لإعادة تعيينه، أزل الإضافة ثم أضفها مرة أخرى. سيؤدي ذلك أيضًا إلى إعادة ضبط إعداداتها."
+  },
+  "badge_preparing": {
+    "message": "يستمع مسبقًا…",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "badge_muted": {
+    "message": "مكتوم: $1"
+  },
+  "badge_lowered": {
+    "message": "مخفوض: $1"
+  },
+  "badge_about": {
+    "message": "(نحو $1 ث)"
+  },
+  "badge_skip": {
+    "message": "تخطٍّ"
+  },
+  "badge_undo": {
+    "message": "تراجع"
+  },
+  "badge_wrong": {
+    "message": "خطأ"
+  },
+  "badge_wrong_tip": {
+    "message": "لم يكن هذا ما قيل. اسمح به وصحّح الخريطة."
+  },
+  "lbl_said": {
+    "message": "قيل \"$1\""
+  },
+  "lbl_sponsor": {
+    "message": "إعلان ممول"
+  },
+  "lbl_skipped": {
+    "message": "تخطاه آخرون"
+  },
+  "lbl_unfamiliar": {
+    "message": "صوت غير مألوف"
+  },
+  "appName": {
+    "message": "MEMA"
+  },
+  "preset_sensory": {
+    "message": "حسّي",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetNote_sensory": {
+    "message": "يخفض الأصوات الحادة والمفاجئة بلطف ومع تلاشٍ سلس. لا يُقطع أي صوت وتبقى الأصوات البشرية واضحة. يخفض تطبيق MEMA لنظام Windows أيضًا صوت المضغ وأصواتًا مزعجة أخرى.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_strict": {
+    "message": "يكتم كل الأصوات وقوائم الكلمات",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_moderate": {
+    "message": "يخفض المؤثرات ويكتم الكلمات القوية",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_tolerant": {
+    "message": "يخفض الأصوات الصريحة فقط",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_kids": {
+    "message": "يكتم الانفجارات والكلمات والأصوات الصريحة",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_nomusic": {
+    "message": "يكتم الموسيقى ويبقي الكلام",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_sensory": {
+    "message": "يخفض الأصوات الحادة والمفاجئة بلطف",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_misophonia": {
+    "message": "يخفض كل شيء عدا الكلام",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_sport": {
+    "message": "يخفض الجمهور ويبقي التعليق",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetShort_custom": {
+    "message": "مزيجك الخاص",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "allSettings": {
+    "message": "كل الإعدادات",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusOn": {
+    "message": "التصفية تعمل على هذا الموقع",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusPaused": {
+    "message": "متوقف مؤقتًا على هذا الموقع",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusPausedShort": {
+    "message": "متوقف",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusOff": {
+    "message": "متوقف في كل مكان. شغّله لبدء التصفية.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusApp": {
+    "message": "تطبيق MEMA يصفّي جهازك بالكامل",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "statusNA": {
+    "message": "يعمل MEMA على المواقع التي فيها صوت وفيديو",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "siteThisPage": {
+    "message": "هذه الصفحة",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "siteToggle": {
+    "message": "صفِّ هذا الموقع",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "filterHereToo": {
+    "message": "صفِّ هنا أيضًا",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "onThisPage": {
+    "message": "في هذه الصفحة",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feedEmpty": {
+    "message": "لم تتم تصفية شيء في هذه الصفحة بعد.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feedEmptyHint": {
+    "message": "يستمع MEMA مسبقًا ويتصرف قبل أن تسمع.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_lowered": {
+    "message": "تم خفض $1",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_muted": {
+    "message": "تم كتم $1",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_words": {
+    "message": "كلمة منطوقة محجوبة: $1",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_sponsor": {
+    "message": "تم كتم الإعلان المدفوع",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_span": {
+    "message": "من $1 إلى $2",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_from": {
+    "message": "منذ $1",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_now": {
+    "message": "الآن",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_undone": {
+    "message": "سُمح به",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "feed_wrong": {
+    "message": "شكرًا، تم التسجيل",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "savedTodayShort": {
+    "message": "وفّرت $1 اليوم",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "presetsTitle": {
+    "message": "الإعدادات المسبقة",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "lockedShort": {
+    "message": "مقفل برمز سري",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "settingsTitle": {
+    "message": "الإعدادات",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secGeneral": {
+    "message": "عام",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secWords": {
+    "message": "الكلمات المنطوقة",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secApp": {
+    "message": "MEMA لنظام Windows",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeTitle": {
+    "message": "عندما يكون تطبيق MEMA قيد التشغيل",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeApp": {
+    "message": "دع التطبيق يتولى ذلك",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeAppHint": {
+    "message": "التطبيق يصفّي كل ما يشغّله جهازك، لذا تتنحى الإضافة جانبًا.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appModeBothHint": {
+    "message": "تصفّي الإضافة أيضًا. مفيد إذا كان التطبيق مضبوطًا على ترك المتصفح.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appRunning": {
+    "message": "تطبيق MEMA يعمل على هذا الجهاز.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "appNotRunning": {
+    "message": "تطبيق MEMA لا يعمل، لذا تصفّي الإضافة بمفردها.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "smooth": {
+    "message": "تلاشٍ سلس (بلا قفزات مفاجئة)",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "sitesPaused": {
+    "message": "المواقع المتوقفة",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "sitesNone": {
+    "message": "لا توجد مواقع متوقفة. أوقف موقعًا من زر شريط الأدوات.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "resume": {
+    "message": "استئناف",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secActivity": {
+    "message": "النشاط",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "secAbout": {
+    "message": "حول",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "privacyLine": {
+    "message": "كل شيء يعمل على جهازك. لا يُرفع شيء مما تسمعه.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "versionLine": {
+    "message": "الإصدار $1",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "moreOptions": {
+    "message": "ضبط دقيق",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "teachNoTab": {
+    "message": "شغّل شيئًا في علامة تبويب أولًا، ثم اضغط هنا.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeTitle": {
+    "message": "مرحبًا بك في MEMA",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcome1": {
+    "message": "يستمع MEMA قبل ثوانٍ مما تشغّله.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcome2": {
+    "message": "يخفض أو يكتم الأصوات التي تختارها: الموسيقى والشتائم والانفجارات المفاجئة وغيرها.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcome3": {
+    "message": "تُلتقط الكلمات من الترجمة قبل أن تُقال.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePickTitle": {
+    "message": "اختر إعدادًا مسبقًا للبدء",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePickHint": {
+    "message": "يمكنك تغييره في أي وقت من شريط الأدوات.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePinTitle": {
+    "message": "ثبّت MEMA في شريط الأدوات",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePin1": {
+    "message": "انقر على قطعة الأحجية أعلى المتصفح.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePin2": {
+    "message": "انقر على الدبوس بجانب MEMA.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomePin3": {
+    "message": "انقر زر MEMA في أي وقت لترى ما فعله.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeAppTitle": {
+    "message": "تريده في كل مكان؟",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeApp": {
+    "message": "تطبيق MEMA لنظام Windows يفعل الشيء نفسه لجهازك بالكامل: الألعاب والمكالمات وتطبيقات الموسيقى وغيرها.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeDone": {
+    "message": "كل شيء جاهز",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "welcomeChosen": {
+    "message": "تم تفعيل $1. كل شيء جاهز.",
+    "description": "Needs native review (new or changed in 0.30)"
+  },
+  "liveMusic": {
+    "message": "إزالة الموسيقى مباشرة",
+    "description": "Needs native review"
+  },
+  "liveMusicHint": {
+    "message": "تبقى الأصوات في هذا التبويب. الأفضل للكلام والفيديو.",
+    "description": "Needs native review"
+  },
+  "liveMusicFail": {
+    "message": "تعذّر البدء في هذا التبويب. أعد تحميل الصفحة وحاول مرة أخرى.",
+    "description": "Needs native review"
+  },
+  "extNameFree": {
+    "message": "MEMA المجاني: ترجمات نظيفة، بلا موسيقى"
+  },
+  "extDescFree": {
+    "message": "يكتم الشتائم (والتجديف إن فعّلته) في الفيديوهات اعتمادًا على ترجماتها، ويزيل الموسيقى من تحت الأصوات."
+  },
+  "welcome1Free": {
+    "message": "تُكتم الشتائم والكلمات التي تختارها اعتمادًا على ترجمة الفيديو، قبل أن تُقال."
+  },
+  "welcome2Free": {
+    "message": "«إزالة الموسيقى مباشرة» تزيل الموسيقى من تحت الأصوات في هذا التبويب."
+  },
+  "welcome3Free": {
+    "message": "يمكنك التراجع في أي وقت من الشارة أو بالضغط على Alt+Shift+U."
+  },
+  "feedEmptyHintFree": {
+    "message": "تُكتم الكلمات اعتمادًا على الترجمة، قبل أن تسمعها."
+  },
+  "welcomeAppFree": {
+    "message": "قريبًا. سيفعل تطبيق MEMA لنظام Windows الشيء نفسه لجهازك بالكامل: الألعاب والمكالمات وتطبيقات الموسيقى وغيرها."
+  }
+}
